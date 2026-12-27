@@ -1,0 +1,6 @@
+{
+  "name": "DigiSafe — Private Bac II Results Prototype",
+  "description": "A Khmer-first interactive prototype for private, student-controlled Grade 12 (Bac II) examination results with confidential access codes, secure school recovery, and revocable temporary share links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
